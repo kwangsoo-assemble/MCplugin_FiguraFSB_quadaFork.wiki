@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Changes from upstream](Changes-from-upstream)
+- [Commands](Commands)
+- [Saving user data](Saving-user-data)
+- [Plugin API](Plugin-API)
+- [Settings](Settings)
+- [Builds](Builds)
+- [History](History)
